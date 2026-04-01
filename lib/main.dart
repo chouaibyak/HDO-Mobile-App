@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.black,
-        body: Column(
+        body: ListView(
           children: [
             Stack(
               children: [
@@ -88,23 +88,95 @@ class MyApp extends StatelessWidget {
                 ),
               ],
             ),
-            Row(
-              children: [
-                Padding(padding: EdgeInsets.only(left: 20,)),
-                Text("Popular Movies", style: TextStyle(color: Colors.white),),
-                SizedBox(width: 210,),
-                Text("See All", style: TextStyle(fontWeight: FontWeight.bold, color:  Colors.amber,),)
-              ],
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text("Popular Movies", style: TextStyle(color: Colors.white)),
+                  Text("See All", style: TextStyle(color: Colors.amber, fontWeight: FontWeight.bold)),
+                ],
+              ),
             ),
-            Row(
-              // children: [
-              //   Expanded(child: ListView(
-              //     children: [
-              //       Image.asset("lib/assets/b_avatar.wabp"),
-              //     ],
-              //   ))
-              // ],
+
+            // SizedBox(height: 10,),
+
+            Container(
+              height: 150,
+              child: ListView(
+                scrollDirection: Axis.horizontal,
+                children: [
+                  SizedBox(width: 20),
+                  Image.asset("lib/assets/elevation.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_avatar.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_drhouse.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_greenland.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_mentalist.webp"),
+                  SizedBox(width: 20),
+                ],
+              ),
+            ),
+            SizedBox(height: 20,),
+
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text("Popular Movies", style: TextStyle(color: Colors.white)),
+                  Text("See All", style: TextStyle(color: Colors.amber, fontWeight: FontWeight.bold)),
+                ],
+              ),
+            ),
+            // SizedBox(height: 20,),
+            Container(
+              height: 150,
+              child: ListView(
+                scrollDirection: Axis.horizontal,
+                children: [
+                  SizedBox(width: 20),
+                  Image.asset("lib/assets/elevation.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_avatar.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_drhouse.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_greenland.webp"),
+                  SizedBox(width: 10),
+                  Image.asset("lib/assets/b_mentalist.webp"),
+                  SizedBox(width: 20),
+                ],
+              ),
             )
+
+
+
+            // Column(
+            //   children: [
+            //     Row(
+            //       children: [
+            //         Padding(padding: EdgeInsets.only(left: 20,)),
+            //         Text("Popular Movies", style: TextStyle(color: Colors.white),),
+            //         SizedBox(width: 210,),
+            //         Text("See All", style: TextStyle(fontWeight: FontWeight.bold, color:  Colors.amber,),)
+            //       ],
+            //     ),
+            //     Row(
+            //       children: [
+            //         Expanded(child: ListView(
+            //           children: [
+            //             Image.asset("lib/assets/b_avatar.webp"),
+            //           ],
+            //         ))
+            //       ],
+            //     )
+            //   ],
+            // ),
+
           ],
         ),
       ),
